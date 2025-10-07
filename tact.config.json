@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/tact-lang/tact/main/src/config/configSchema.json",
+  "projects": [
+    {
+      "name": "Counter",
+      "path": "contracts/counter.tact",
+      "output": "build/Counter",
+      "options": {
+        "debug": false,
+        "external": false
+      },
+      "mode": "full"
+    },
+    {
+      "name": "BulkAdder",
+      "path": "contracts/bulk_adder.tact",
+      "output": "build/BulkAdder",
+      "options": {
+        "debug": false,
+        "external": false
+      },
+      "mode": "full"
+    },
+    {
+      "name": "Fund",
+      "path": "contracts/fund.tact",
+      "output": "build/Fund",
+      "options": {
+        "debug": false,
+        "external": false
+      },
+      "mode": "full"
+    },
+    {
+      "name": "Company",
+      "path": "contracts/company.tact",
+      "output": "build/Company",
+      "options": {
+        "debug": false,
+        "external": false
+      },
+      "mode": "full"
+    },
+    {
+      "name": "Company2",
+      "path": "contracts/company2.tact",
+      "output": "build/Company2",
+      "options": {
+        "debug": false,
+        "external": false
+      },
+      "mode": "full"
+    }
+  ]
+}
